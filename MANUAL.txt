@@ -1,0 +1,198 @@
+TTWVR Gunslinger v1.6.2
+=======================
+Gun spinning, lever-action spin cocking, revolver fanning and single action mode for Tale of Two Realities VR (TTWVR).
+By: TrueGamerzOnly and Logri
+
+Spin any pistol on your trigger finger like an Old West gunslinger, spin-cock a lever-action rifle or shotgun with one
+hand, and fan a revolver's hammer with your other hand, one shot per stroke, as fast as your hand can go.
+
+
+REQUIREMENTS
+- Tale of Two Realities VR (TTWVR) 1.3.1 hotfix 2, 1.3.1 hotfix 1, 1.3 hotfix 4, 1.3, 1.2 (Backpack update), 1.1.9, 1.1.8 ("TTWVR RT") or 1.1.7. The mod reads TTWVR's controller and hand data, so it
+  is made for these exact TTWVR builds: with any other version it does nothing (it writes a line to its log and leaves
+  the game alone) until it is updated.
+- xNVSE.
+- Works with every headset / controller TTWVR supports (it uses TTWVR's own controller input).
+- Optional, for the in-game settings page: The Mod Configuration Menu (MCM) + MCM Extender (and MCM Extender's own
+  requirements: JIP LN, JohnnyGuitar, ShowOff, UIO). Without them everything works; the spin button is then set in
+  Data\config\TTWVRGunslinger.ini.
+- Optional: TTWVR Weapon Extender - needed for the lever spin (it works the lever), and its laser is switched off
+  during a spin. Without it pistol spins and fanning work as before; lever-action guns just don't spin.
+
+
+INSTALL
+Install with your mod manager (or copy the NVSE folder into Data). No plugin (.esp) - safe to add or remove at any time.
+Updating: replace both files (the .dll and the .ini).
+
+
+HOW TO USE
+Works in either hand (TTWVR's left-handed shooting too).
+
+Spin (any pistol - revolvers, semi-autos, energy pistols, modded pistols; not SMGs or other automatic guns):
+1. Hold the pistol and press the SPIN BUTTON = SPIN MODE. By default that is touching the THUMB REST (Valve Index: the
+   trackpad); any other button can be set in game (see SPIN BUTTON below). In spin mode the gun stays in your hand
+   without holding grip.
+2. Flick your wrist (barrel whipping down or up): the gun spins on your trigger finger, your other fingers open out of
+   its way. Flick again in the same direction to keep it spinning; it slows down and lands back in your grip.
+3. Press the spin button again = spin mode off (after the gun lands):
+   - still holding grip: the gun stays in your hand,
+   - not holding grip: it goes back to its holster.
+   No shots while the gun spins.
+
+Lever spin (lever-action rifles and shotguns: Cowboy Repeater, Trail Carbine, Brush Gun, Lever-Action Shotgun and
+modded lever actions; needs TTWVR Weapon Extender):
+1. Hold the gun by its grip and press the SPIN BUTTON = spin mode. Take your OTHER hand off the gun.
+2. Flick your wrist: the gun makes ONE full turn around your hand in the lever loop, and the lever works during the
+   turn - it swings open, closes and chambers the next round, with the lever sound.
+3. Flick again for the next round. Press the spin button again to leave spin mode.
+   Ejection, ammo and chambering stay TTWVR's own lever action (an empty magazine cycles empty).
+
+Fanning (revolvers only):
+1. Hold the revolver normally (or in spin mode).
+2. Hold your OTHER hand's TRIGGER and bring that hand flat across the top of the gun onto the hammer, like a cowboy
+   fanning a six-shooter: the hand links to the hammer.
+3. Move the hand DOWN: the hammer cocks back with it, slips off and fires.
+4. Bring the hand back UP with the trigger still held: it links again. Up and down = continuous fanning.
+   Let go of the trigger (or pull the hand away) before the hammer is fully back = it goes back down, no shot.
+   Each shot uses a round as usual; an empty cylinder just clicks.
+
+Pull the hammer back by hand (revolvers, single action mode on or off):
+1. Bring your OTHER hand to the hammer with the hand open (grip not held).
+2. Press that hand's TRIGGER at the hammer and pull STRAIGHT BACK. At full cock the hammer stays back (click + buzz).
+3. Pull the gun's trigger to fire. Letting go of the hammer before it is all the way back = it goes down, no shot.
+   With the gun's trigger held while you pull, it fires as soon as the hammer is all the way back.
+   Ini: [Fan] bPull=0 turns this off.
+
+
+Single action mode (revolvers only, OFF by default). A revolver then fires only when its hammer is cocked, and you cock
+it again for every shot.
+- TURN IT ON / OFF: press the SINGLE ACTION BUTTON while you hold a revolver (default: B on the gun hand); a corner
+  message says ON or OFF. Or: Pause menu > Mod Configuration > TTWVR Gunslinger > Single action (revolvers). The same
+  page sets the button (press it, or pick it from the list), the same way as the spin button. The game does not see
+  that button while you hold a revolver.
+  Option on the same page: "Press" (default) or "Hold 3 seconds" - then the button must be held 3 seconds to switch
+  (you feel a buzz), and a quick tap still does the button's normal job. Choose this if you use VATS: B opens VATS, and
+  with "Press" B only switches single action while you hold a revolver.
+  WARNING: do NOT use the same button for spin mode and single action. The mod refuses it when you set a button by
+  pressing it; if you pick the same one from the lists, the single action button is off until you change one.
+- COCK IT: flick the thumbstick of the hand holding the gun DOWN, like a thumb on the hammer.
+  Your thumb lifts, reaches the hammer and pulls it back; the gun can fire once the hammer is all the way back.
+  Gun in your RIGHT hand: left stick walks, right stick turns (and cocks), as usual.
+  Gun in your LEFT hand: the sticks swap - right stick walks, left stick turns and cocks.
+  A gun in EACH hand (TTWVR's second gun, drawn into the other hand): both sticks only cock their own hand's gun - no
+  walking or turning - until a hand is free again or single action is off. The second gun needs TTWVR 1.3 hotfix 4
+  or later.
+- BY HAND: hold your OTHER hand's trigger, bring that hand onto the hammer as for fanning, and pull down. The hammer stays
+  back; pull the gun's trigger to fire.
+Fanning still works: keep the gun's trigger held while you fan and every stroke fires, like a real single action.
+Letting go of the gun lowers the hammer. VATS shots are not affected. Without MCM: iSingleAction=1 in
+Data\config\TTWVRGunslinger.ini.
+
+Realistic mode (OFF by default; Mod Configuration > TTWVR Gunslinger > Single action): the .357 Magnum revolver, Lucky
+and the Someguy series' Sweet Revenge, Shane's Bane, Ambition and Old Scratch must always be cocked by hand, like the
+real single action guns. The .44s, .32s, Police Pistol, Ranger Sequoia and all other revolvers fire normally.
+
+Hammer follows the trigger (on by default, looks only): with single action off, the hammer moves back as you squeeze
+the trigger and drops on the shot. On the 12 standard revolvers the trigger and your index finger move with it.
+
+Second gun (TTWVR's dual wield, TTWVR 1.3 hotfix 4 or later): it spins too. With the default button setting,
+press the spin button on the SECOND gun's own controller while gripping it, then flick that wrist. If the spin button is
+set to one fixed button, that button switches both guns. Its hammer and your thumb move like the main gun's.
+
+
+SETTINGS
+NVSE\Plugins\TTWVRGunslinger.ini - every value is explained in the file: the spin button, how hard to flick, spin
+speeds, the lever spin (on/off, turn speed, when the lever opens / closes), how fast the hand opens, how close / how flat the fanning hand must be, how far down it moves per shot, how
+far the hammer turns, the hammer pull, and whether the arm bends to the linked hand.
+
+SPIN BUTTON (thumb rest acting up? use any other button):
+1. Pause menu > Mod Configuration > TTWVR Gunslinger.
+2. Turn "Set spin button" On and close the menu.
+3. Within 15 seconds press the VR button you want (A, B, X, Y, a thumbstick click, a thumb rest or Menu). A corner
+   message confirms it. While it waits, your buttons do nothing else.
+If you held a gun while pressing it, the mod remembers whether it was your gun hand's button or your other hand's, and
+keeps it that way when the gun is in the other hand (left-handed shooting). The same page lets you pick the button
+from a list, change which hand it belongs to, and whether the game still sees it: by default the game does not see
+the spin button while you hold a pistol in that hand (except a thumb rest), so the press only toggles spin mode
+instead of also doing its normal job. Without MCM: edit Data\config\TTWVRGunslinger.ini (explained in the file).
+
+
+KNOWN LIMITATIONS
+- Fanning and pulling the hammer back by hand need a free hand, so they do not work with a gun in each hand.
+- The second gun: a modded revolver's hammer may move less until you have held that gun as your main gun once.
+- The thumb is drawn only when it can reach the hammer; otherwise the hammer goes back without it.
+- While the fanning hand is linked to the hammer, the arm bends at the elbow to reach it - the elbow can sit a little
+  off from your real one.
+- Fanning: the game fires the shot itself (sound, recoil, animation) as long as the revolver can keep up; strokes
+  faster than about two a second are fired directly, without the firing animation.
+- The Mateba's and MP412's hammers move less than the others: further back they would sink into the frame.
+- A revolver counts for fanning when its model has a cylinder part (all vanilla revolvers and most modded ones). A
+  revolver whose hammer part can't be used still fans, but its hammer does not move.
+- The game files a few non-pistols as one-handed pistols, so they can spin too: Sawed-Off Shotgun / Big Boomer,
+  Detonator, R9000 camera, Euclid's C-Finder.
+
+
+CHANGELOG
+1.6.2 - Works with TTWVR 1.3.1 hotfix 2 as well as 1.3.1 hotfix 1, 1.3 hotfix 4, 1.3, 1.2, 1.1.9, 1.1.8 and 1.1.7.
+        On hotfix 2, older versions of this mod switch themselves off (no button does anything).
+1.6.1 - Fix: when TTWVR runs through OpenVR (SteamVR without 32-bit OpenXR) the mod got no
+        controller input: no button, spin, fanning or cocking. Needs TTWVR 1.3 hotfix 4 or 1.3.1 hotfix 1.
+      - There is no thumb rest or Menu button in that mode: with the spin button on a thumb rest (the default), CLICK THE
+        THUMBSTICK of that hand instead, or set another button in the MCM.
+1.6.0 - From Logri's Manual Cocking 1.0.9, merged with the author's blessing:
+      - YOUR THUMB COCKS THE HAMMER when you flick the stick down. The cock now takes about a third of a second.
+      - THE HAMMER FOLLOWS THE TRIGGER with single action off; trigger and index finger too on the 12 standard revolvers.
+      - REALISTIC MODE (optional): the .357, Lucky and four Someguy revolvers must always be cocked by hand.
+      - SECOND GUN: spins, and its hammer and your thumb move. A hand that holds a gun no longer fans by accident.
+      - Guard against a TTWVR crash while reloading (1.3 hotfix 4 and 1.3.1 hotfix 1). Ini [Fix] bReloadCrash=0 = off.
+      - New MCM page "Hammer, thumb, second gun".
+1.5.0 - Hammers no longer cock back too far: every vanilla revolver (and the Another Millenia, Gun and Friends and FO3
+        Unique Items Overhaul ones) has its own measured angle, and the hand sits on the real tip of the hammer.
+        Fixed: cocking right after a shot could turn the hammer back twice as far.
+      - PULL THE HAMMER BACK BY HAND: straight back with your other hand; let go early to cancel.
+      - Fanning shots are fired by the game itself: its own sound, recoil and animation.
+      - Dry fire: an empty revolver clicks when its hammer falls.
+      - Several of these ideas and the vanilla hammer measurements come from Logri's Manual Cocking.
+      - New ini lines: [Fan] fHammerAngle (replaces fCockAngle), bPull, fPullTravel, bNativeShot, fNativeGap.
+1.4.2 - Works with TTWVR 1.3.1 hotfix 1 as well as 1.3 hotfix 4, 1.3, 1.2, 1.1.9, 1.1.8 and 1.1.7. Nothing else changed.
+1.4.1 - Single action button on "Hold 3 seconds": a quick tap does the button's normal job again (B opens VATS with a
+        revolver in hand). Menus always get the button.
+1.4.0 - Single action: a SINGLE ACTION BUTTON turns the mode on and off in game (default B on the gun hand). Cocking is
+        now a flick down on the gun hand's thumbstick (the cocking button setting is gone). Gun in the left hand: the
+        sticks swap (right stick walks). A gun in each hand (TTWVR's second gun, TTWVR 1.3 hotfix 4): both sticks cock,
+        each its own hand's revolver. Option: hold the single action button 3 seconds to switch instead of a press.
+1.3.0 - SINGLE ACTION MODE for revolvers (MCM, off by default): cock the hammer before every shot, with a button you
+        choose (default: gun hand's thumbstick down) or by pulling it back with your other hand. Works in both hands.
+1.2.5 - Works with the new TTWVR 1.3 as well as 1.2, 1.1.9, 1.1.8 and 1.1.7. Nothing else changed.
+1.2.4 - Works with the new TTWVR 1.2 (Backpack update) as well as 1.1.9, 1.1.8 and 1.1.7. Nothing else changed.
+1.2.3 - Fix: revolvers whose model has a part named "lever" (for example a Raging Bull with a cylinder-release lever)
+        got the lever-action spin instead of the pistol spin. A gun with a cylinder is now always treated as a revolver.
+1.2.2 - Works with the new TTWVR 1.1.9 as well as 1.1.8 and 1.1.7. Nothing else changed.
+1.2.1 - Works with the new TTWVR 1.1.8 (TTWVR RT) as well as 1.1.7. Nothing else changed.
+1.2.0 - LEVER SPIN: spin-cock lever-action rifles and shotguns with one hand - one turn per flick, the lever opens,
+        closes and chambers the next round during the turn, with the vanilla lever sound (Lever-Action Shotgun:
+        its own). Needs TTWVR Weapon Extender. Ini [Lever]: bLeverSpin (0 = off), fSpinSpeed, fOpenAt, fCloseAt.
+1.1.3 - TTWVR Weapon Extender laser: switched off while the gun spins (the beam could not turn with the gun) and back
+        on when it lands - only if it was on. Ini [Spin] bLaserOff=0 keeps the old behaviour. Nothing changes
+        without the extender. (Idea: airblack.)
+1.1.2 - Fanning with TTWVR Gun Jamming installed: a jammed revolver / dud round clicks instead of firing.
+1.1.1 - Smoother frame rate while spinning: the spin reuses the gun setup made when the gun is drawn (it was
+        rebuilt at every spin start), far fewer memory checks per frame, and the MCM settings file is only re-read
+        when it actually changed (never mid-spin or mid-fan).
+1.1   - Spin button can be any VR button, set in game by pressing it (MCM page, MCM Extender) or picked from a list;
+        it can follow the gun hand or stay on the other hand. Default stays the thumb rest.
+      - Crash fix from 1.0.1: the gun's model is checked every frame and the spin stops safely if the game rebuilds
+        it mid-spin.
+1.0   - First release.
+
+
+BUG REPORTS
+Set bLogSpin=1 in the ini, reproduce the problem, and attach Documents\My Games\FalloutNV\TTWVRGunslinger.log.
+
+
+CREDITS
+- The TTWVR team for Tale of Two Realities VR.
+- airblack, for the ttwvr-patch-kit tools that made TTWVR's internals readable.
+- Logri, author of Manual Cocking for TTWVR: hammer measurements, the hammer pull, the dry fire, the native shot idea; the thumb and
+  trigger animations and their measurements, realistic mode, the second gun findings and the reload crash guard.
+- xNVSE team.
