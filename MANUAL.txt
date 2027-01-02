@@ -1,4 +1,4 @@
-TTWVR Gunslinger v1.6.2
+TTWVR Gunslinger v1.6.3
 =======================
 Gun spinning, lever-action spin cocking, revolver fanning and single action mode for Tale of Two Realities VR (TTWVR).
 By: TrueGamerzOnly and Logri
@@ -8,7 +8,7 @@ hand, and fan a revolver's hammer with your other hand, one shot per stroke, as 
 
 
 REQUIREMENTS
-- Tale of Two Realities VR (TTWVR) 1.3.1 hotfix 2, 1.3.1 hotfix 1, 1.3 hotfix 4, 1.3, 1.2 (Backpack update), 1.1.9, 1.1.8 ("TTWVR RT") or 1.1.7. The mod reads TTWVR's controller and hand data, so it
+- Tale of Two Realities VR (TTWVR) 1.3.2 hotfix 5, 1.3.1 hotfix 2, 1.3.1 hotfix 1, 1.3 hotfix 4, 1.3, 1.2 (Backpack update), 1.1.9, 1.1.8 ("TTWVR RT") or 1.1.7. The mod reads TTWVR's controller and hand data, so it
   is made for these exact TTWVR builds: with any other version it does nothing (it writes a line to its log and leaves
   the game alone) until it is updated.
 - xNVSE.
@@ -133,6 +133,8 @@ KNOWN LIMITATIONS
 
 
 CHANGELOG
+1.6.3 - Works with TTWVR 1.3.2 hotfix 5 as well as 1.3.1 hotfix 2, 1.3.1 hotfix 1, 1.3 hotfix 4, 1.3, 1.2, 1.1.9, 1.1.8 and 1.1.7.
+        On 1.3.2, older versions of this mod switch themselves off (no button does anything).
 1.6.2 - Works with TTWVR 1.3.1 hotfix 2 as well as 1.3.1 hotfix 1, 1.3 hotfix 4, 1.3, 1.2, 1.1.9, 1.1.8 and 1.1.7.
         On hotfix 2, older versions of this mod switch themselves off (no button does anything).
 1.6.1 - Fix: when TTWVR runs through OpenVR (SteamVR without 32-bit OpenXR) the mod got no
