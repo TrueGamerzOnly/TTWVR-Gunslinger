@@ -18,7 +18,7 @@ Everything is explained in [MANUAL.txt](MANUAL.txt), which also comes with the d
 
 ## What you need
 
-- Tale of Two Realities VR (TTWVR), one of these versions: 1.3.1 hotfix 2, 1.3.1 hotfix 1, 1.3 hotfix 4, 1.3, 1.2 (Backpack update), 1.1.9, 1.1.8 (RT), 1.1.7
+- Tale of Two Realities VR (TTWVR), one of these versions: 1.3.2 hotfix 5, 1.3.1 hotfix 2, 1.3.1 hotfix 1, 1.3 hotfix 4, 1.3, 1.2 (Backpack update), 1.1.9, 1.1.8 (RT), 1.1.7
 - xNVSE
 - Optional: MCM + MCM Extender for the in-game settings page
 - Optional: TTWVR Weapon Extender for the lever spin
